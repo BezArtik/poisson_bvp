@@ -1,0 +1,18 @@
+[problem]
+a = 0.0
+b = 2.0
+c = 0.0
+d = 1.0
+n = 3
+m = 3
+exact = "1 - (x-1)^2 - (y-0.5)^2"
+
+[problem.rhs]
+f = "4.0"
+
+[solver]
+eps = 1e-8
+max_iter = 10000
+
+[output]
+dir = "labwork/output"
